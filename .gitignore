@@ -1,0 +1,47 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.buildpath
+.settings/
+nbproject/
+
+# PHP
+*.log
+*.cache
+vendor/
+composer.lock
+.phpunit.result.cache
+.php_cs.cache
+.phpstan.neon
+.php_cs
+.php_cs.dist.php
+
+# Environment
+.env
+.env.*
+
+# Coverage & Reports
+coverage/
+build/
+reports/
+
+# Node (if any frontend assets are managed)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime
+*.pid
+*.seed
